@@ -133,3 +133,9 @@ pytest
 
 MIT. Part of a [100+ portfolio series](https://sen.ltd/portfolio/) by
 [SEN 合同会社](https://sen.ltd/).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/whats-actually-in-this-csv-a-zero-dep-python-profiler-1bfh
+<!-- /sen-publish:links -->
